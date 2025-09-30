@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesafioRpg", "DesafioRpg.csproj", "{5A8C2988-C25B-4C99-ADBB-C1C76AA8F3DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A8C2988-C25B-4C99-ADBB-C1C76AA8F3DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A8C2988-C25B-4C99-ADBB-C1C76AA8F3DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A8C2988-C25B-4C99-ADBB-C1C76AA8F3DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A8C2988-C25B-4C99-ADBB-C1C76AA8F3DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F588553-DF7E-4A02-82F6-45F17661556C}
+	EndGlobalSection
+EndGlobal
